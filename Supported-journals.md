@@ -16,7 +16,7 @@
 |13|v.1.4.0|wiley|WileyOnlineLibrary|[onlinelibrary.wiley.com](https://onlinelibrary.wiley.com)|
 |14|v.1.4.0|jbc|JBC|[www.jbc.org](https://www.jbc.org)|
 |15|v.1.4.0|biologists|Biologists|[jcs.biologists.org](https://jcs.biologists.org)|
-|16|v.1.4.0|bmc|BioMedCentral|[bmcbioinformatics.biomedcentral.com](https://bmcbioinformatics.biomedcentral.com)|
+|16|v.1.4.0|biomedcentral|BioMedCentral|[bmcbioinformatics.biomedcentral.com](https://bmcbioinformatics.biomedcentral.com)<br>[retrovirology.biomedcentral.com](https://retrovirology.biomedcentral.com)<br>[bmcevolbiol.biomedcentral.com](https://bmcevolbiol.biomedcentral.com)<br>[bmcgenomics.biomedcentral.com](https://bmcgenomics.biomedcentral.com)|
 |17|v.1.4.0|ieee|IEEEXplore|[ieeexplore.ieee.org](https://ieeexplore.ieee.org)|
 |18|v.1.4.0|jstage|JSTAGE|[www.jstage.jst.go.jp](https://www.jstage.jst.go.jp)|
 |19|v.1.4.0|acs|ACSPublications|[pubs.acs.org](https://pubs.acs.org/)|
