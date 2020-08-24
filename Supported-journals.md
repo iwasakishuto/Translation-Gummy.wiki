@@ -52,8 +52,4 @@
 |49|v.3.4.0|bioscience|Bioscienc|[www.bioscience.org](https://www.bioscience.org)|
 |50|v.3.4.0|radiographics|RadioGraphics|[pubs.rsna.org](https://pubs.rsna.org)|
 |51|v.3.4.0|pediatricsurgery|PediatricSurgery|[www.jpedsurg.org](https://www.jpedsurg.org)|
-
-
-
-
-  
+|52|v.3.4.3|agu|AGUPublications|[agupubs.onlinelibrary.wiley.com](https://agupubs.onlinelibrary.wiley.com)|
