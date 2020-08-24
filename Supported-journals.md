@@ -19,7 +19,7 @@
 |16|v.1.4.0|biomedcentral|BioMedCentral|[biologydirect.biomedcentral.com](https://biologydirect.biomedcentral.com)<br>[bmcbioinformatics.biomedcentral.com](https://bmcbioinformatics.biomedcentral.com)<br>[bmcevolbiol.biomedcentral.com](https://bmcevolbiol.biomedcentral.com)<br>[bmcgenomics.biomedcentral.com](https://bmcgenomics.biomedcentral.com)<br>[retrovirology.biomedcentral.com](https://retrovirology.biomedcentral.com)|
 |17|v.1.4.0|ieee|IEEEXplore|[ieeexplore.ieee.org](https://ieeexplore.ieee.org)|
 |18|v.1.4.0|jstage|JSTAGE|[www.jstage.jst.go.jp](https://www.jstage.jst.go.jp)|
-|19|v.1.4.0|acs|ACSPublications|[pubs.acs.org](https://pubs.acs.org/)|
+|19|v.1.4.0|acspublications|ACSPublications|[pubs.acs.org](https://pubs.acs.org/)|
 |20|v.1.4.0|stemcells|StemCells|[stemcellsjournals.onlinelibrary.wiley.com](https://stemcellsjournals.onlinelibrary.wiley.com)|
 |21|v.1.4.0|unikeio|KeioUni|[keio.pure.elsevier.com](https://keio.pure.elsevier.com)|
 |22|v.1.4.0|plosone|PLOSONE|[journals.plos.org](https://journals.plos.org)|
@@ -30,7 +30,7 @@
 |27|v.1.4.0|spandidos|Spandidos|[www.spandidos-publications.com](https://www.spandidos-publications.com)|
 |28|v.1.4.0|tandfonline|TaylorandFrancisOnline|[www.tandfonline.com](https://www.tandfonline.com)|
 |29|v.3.2.0|biorxiv|bioRxiv|[www.biorxiv.org](https://www.biorxiv.org)|
-|30|v.3.2.0|rsc|RSC|[pubs.rsc.org](https://pubs.rsc.org)|
+|30|v.3.2.0|rscpublishing|RSCPublishing|[pubs.rsc.org](https://pubs.rsc.org)|
 |31|v.3.2.0|jsse|JSSE|[www.jsse.org](https://www.jsse.org)|
 |32|v.3.2.0|scienceadvances|ScienceAdvances|[advances.sciencemag.org](https://advances.sciencemag.org)|
 |33|v.3.2.0|medrxiv|medRxiv|[www.medrxiv.org](https://www.medrxiv.org)|
