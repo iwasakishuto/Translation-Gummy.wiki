@@ -53,5 +53,5 @@
 |50|v.3.4.0|radiographics|RadioGraphics|[pubs.rsna.org](https://pubs.rsna.org)|
 |51|v.3.4.0|pediatricsurgery|PediatricSurgery|[www.jpedsurg.org](https://www.jpedsurg.org)|
 |52|v.3.4.3|agupublications|AGUPublications|[agupubs.onlinelibrary.wiley.com](https://agupubs.onlinelibrary.wiley.com)|
-|53||nejm|NEJM|[www.nejm.org](https://www.nejm.org)|
-|54||lwwjournals|LWWJournals|[journals.lww.com](https://journals.lww.com)|
+|53|v3.4.4|nejm|NEJM|[www.nejm.org](https://www.nejm.org)|
+|54|v3.4.4|lwwjournals|LWWJournals|[journals.lww.com](https://journals.lww.com)|
