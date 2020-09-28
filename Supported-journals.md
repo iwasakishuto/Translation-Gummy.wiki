@@ -26,8 +26,8 @@
 |23|v.1.4.0|frontiers|[www.frontiersin.org](https://www.frontiersin.org)|
 |24|v.1.4.0|RNAjournal|[rnajournal.cshlp.org](https://rnajournal.cshlp.org)|
 |25|v.1.4.0|IntechOpen|[www.intechopen.com](https://www.intechopen.com)|
-|26|v.1.4.0|nrcresearchpress|NRCResearchPress|[www.nrcresearchpress.com](https://www.nrcresearchpress.com)|
-|27|v.1.4.0|spandidos|Spandidos|[www.spandidos-publications.com](https://www.spandidos-publications.com)|
+|26|v.1.4.0|NRCResearchPress|[www.nrcresearchpress.com](https://www.nrcresearchpress.com)|
+|27|v.1.4.0|Spandidos|[www.spandidos-publications.com](https://www.spandidos-publications.com)|
 |28|v.1.4.0|TaylorandFrancisOnline|[www.tandfonline.com](https://www.tandfonline.com)|
 |29|v.3.2.0|bioRxiv|[www.biorxiv.org](https://www.biorxiv.org)|
 |30|v.3.2.0|RSCPublishing|[pubs.rsc.org](https://pubs.rsc.org)|
