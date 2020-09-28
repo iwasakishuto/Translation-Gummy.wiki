@@ -55,7 +55,7 @@
 |52|v.3.4.3|AGUPublications|[agupubs.onlinelibrary.wiley.com](https://agupubs.onlinelibrary.wiley.com)|
 |53|v3.4.4|NEJM|[www.nejm.org](https://www.nejm.org)|
 |54|v3.4.4|LWWJournals|[journals.lww.com](https://journals.lww.com)|
-|55||ARVO|[iovs.arvojournals.org](https://iovs.arvojournals.org/)<br>[jov.arvojournals.org](https://jov.arvojournals.org/)<br>[tvst.arvojournals.org](https://tvst.arvojournals.org/)|
+|55||ARVOJournals|[iovs.arvojournals.org](https://iovs.arvojournals.org/)<br>[jov.arvojournals.org](https://jov.arvojournals.org/)<br>[tvst.arvojournals.org](https://tvst.arvojournals.org/)|
 |56||LearningMemory|[learnmem.cshlp.org](https://learnmem.cshlp.org/)|
 |57||ScienceMag|[science.sciencemag.org](https://science.sciencemag.org/)|
 |58||PsyChiArtist|[www.psychiatrist.com](https://www.psychiatrist.com/)|
