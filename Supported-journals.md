@@ -49,7 +49,7 @@
 |46|v.3.4.0|MolCellBio|[mcb.asm.org](https://mcb.asm.org)|
 |47|v.3.4.0|JKMS|[jkms.org](https://jkms.org)|
 |48|v.3.4.0|JKNS|[www.jkns.or.kr](https://www.jkns.or.kr)|
-|49|v.3.4.0|Bioscienc|[www.bioscience.org](https://www.bioscience.org)|
+|49|v.3.4.0|Bioscience|[www.bioscience.org](https://www.bioscience.org)|
 |50|v.3.4.0|RadioGraphics|[pubs.rsna.org](https://pubs.rsna.org)|
 |51|v.3.4.0|PediatricSurgery|[www.jpedsurg.org](https://www.jpedsurg.org)|
 |52|v.3.4.3|AGUPublications|[agupubs.onlinelibrary.wiley.com](https://agupubs.onlinelibrary.wiley.com)|
