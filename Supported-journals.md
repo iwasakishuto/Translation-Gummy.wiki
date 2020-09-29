@@ -61,3 +61,4 @@
 |58||PsyChiArtist|[www.psychiatrist.com](https://www.psychiatrist.com/)|
 |59||EuropePMC|[europepmc.org](https://europepmc.org/)|
 |60||Oncotarget|[www.oncotarget.com](https://www.oncotarget.com/)|
+|61||ClinicalEndoscopy|[www.e-ce.org](https://www.e-ce.org/)|
