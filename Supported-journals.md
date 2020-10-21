@@ -60,5 +60,5 @@
 |57|v3.5.0|PsyChiArtist|[www.psychiatrist.com](https://www.psychiatrist.com/)|
 |58|v3.5.0|Oncotarget|[www.oncotarget.com](https://www.oncotarget.com/)|
 |59|v3.5.0|ClinicalEndoscopy|[www.e-ce.org](https://www.e-ce.org/)|
-|60||EMBOpress|[www.embopress.org](https://www.embopress.org/)|
-|61||ASPB|[www.plantphysiol.org](http://www.plantphysiol.org/)|
+|60|v3.5.2|EMBOpress|[www.embopress.org](https://www.embopress.org/)|
+|61|v3.5.2|ASPB|[www.plantphysiol.org](http://www.plantphysiol.org/)|
