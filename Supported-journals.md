@@ -64,3 +64,4 @@
 |61|v3.5.2|ASPB|[www.plantphysiol.org](http://www.plantphysiol.org/)|
 |62||BiomedGrid|[biomedgrid.com](https://biomedgrid.com/)|
 |63||NRR|[www.nrronline.org](https://www.nrronline.org/)|
+|64||YMJ|[eymj.org](https://eymj.org/)|
