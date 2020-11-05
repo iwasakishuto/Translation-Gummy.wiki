@@ -63,3 +63,4 @@
 |60|v3.5.2|EMBOpress|[www.embopress.org](https://www.embopress.org/)|
 |61|v3.5.2|ASPB|[www.plantphysiol.org](http://www.plantphysiol.org/)|
 |62||BiomedGrid|[biomedgrid.com](https://biomedgrid.com/)|
+|63||NRR|[www.nrronline.org](https://www.nrronline.org/)|
