@@ -15,7 +15,7 @@
 |12|v.1.4.0|WileyOnlineLibrary|[febs.onlinelibrary.wiley.com](https://febs.onlinelibrary.wiley.com)<br>[onlinelibrary.wiley.com](https://onlinelibrary.wiley.com)|
 |13|v.1.4.0|JBC|[www.jbc.org](https://www.jbc.org)|
 |14|v.1.4.0|Biologists|[bio.biologists.org](https://bio.biologists.org)<br>[dev.biologists.org](https://dev.biologists.org)<br>[jcs.biologists.org](https://jcs.biologists.org)|
-|15|v.1.4.0|BioMedCentral|[biologydirect.biomedcentral.com](https://biologydirect.biomedcentral.com)<br>[bmcbioinformatics.biomedcentral.com](https://bmcbioinformatics.biomedcentral.com)<br>[bmcevolbiol.biomedcentral.com](https://bmcevolbiol.biomedcentral.com)<br>[bmcgenomics.biomedcentral.com](https://bmcgenomics.biomedcentral.com)<br>[retrovirology.biomedcentral.com](https://retrovirology.biomedcentral.com)|
+|15|v.1.4.0|BioMedCentral|[biologydirect.biomedcentral.com](https://biologydirect.biomedcentral.com)<br>[bmcbioinformatics.biomedcentral.com](https://bmcbioinformatics.biomedcentral.com)<br>[bmcevolbiol.biomedcentral.com](https://bmcevolbiol.biomedcentral.com)<br>[bmcgenomics.biomedcentral.com](https://bmcgenomics.biomedcentral.com)<br>[bmcmedicine.biomedcentral.com](https://bmcmedicine.biomedcentral.com)<br>[retrovirology.biomedcentral.com](https://retrovirology.biomedcentral.com)|
 |16|v.1.4.0|IEEEXplore|[ieeexplore.ieee.org](https://ieeexplore.ieee.org)|
 |17|v.1.4.0|JSTAGE|[www.jstage.jst.go.jp](https://www.jstage.jst.go.jp)|
 |18|v.1.4.0|ACSPublications|[pubs.acs.org](https://pubs.acs.org/)|
