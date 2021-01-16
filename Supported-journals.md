@@ -65,5 +65,5 @@
 |62|v3.6.0|BiomedGrid|[biomedgrid.com](https://biomedgrid.com/)|
 |63|v3.6.0|NRR|[www.nrronline.org](https://www.nrronline.org/)|
 |64|v3.6.0|YMJ|[eymj.org](https://eymj.org/)|
-|65||TheLancet|[www.thelancet.com](https://www.thelancet.com/)|
-|66||FutureScience|[www.future-science.com](https://www.future-science.com/)|
+|65|v3.8.0|TheLancet|[www.thelancet.com](https://www.thelancet.com/)|
+|66|v3.8.0|FutureScience|[www.future-science.com](https://www.future-science.com/)|
