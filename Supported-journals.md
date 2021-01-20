@@ -67,3 +67,5 @@
 |64|v3.6.0|YMJ|[eymj.org](https://eymj.org/)|
 |65|v3.8.0|TheLancet|[www.thelancet.com](https://www.thelancet.com/)|
 |66|v3.8.0|FutureScience|[www.future-science.com](https://www.future-science.com/)|
+|67|v3.8.1|Scitation|[aip.scitation.org](https://aip.scitation.org/)<br>[www.scitation.org](https://www.scitation.org/)|
+|68|v3.8.1|IOPScience|[iopscience.iop.org](https://iopscience.iop.org/)|
