@@ -73,5 +73,5 @@
 |70|v3.8.2|PsycNet|[psycnet.apa.org](https://psycnet.apa.org/)|
 |71|v3.8.2|MinervaMedica|[www.minervamedica.it](https://www.minervamedica.it/)|
 |72|v3.8.2|JNeurosci|[www.jneurosci.org](https://www.jneurosci.org/)|
-|73||Hindawi|[www.hindawi.com](https://www.hindawi.com/)|
-|74||ChemRxiv|[chemrxiv.org](https://chemrxiv.org/)|
+|73|v3.9.0|Hindawi|[www.hindawi.com](https://www.hindawi.com/)|
+|74|v3.9.0|ChemRxiv|[chemrxiv.org](https://chemrxiv.org/)|
