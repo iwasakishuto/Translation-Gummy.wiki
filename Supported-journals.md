@@ -75,3 +75,4 @@
 |72|v3.8.2|JNeurosci|[www.jneurosci.org](https://www.jneurosci.org/)|
 |73|v3.9.0|Hindawi|[www.hindawi.com](https://www.hindawi.com/)|
 |74|v3.9.0|ChemRxiv|[chemrxiv.org](https://chemrxiv.org/)|
+|75||ScienceDaily|[www.sciencedaily.comy](https://www.sciencedaily.com)|
