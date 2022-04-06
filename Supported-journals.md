@@ -77,3 +77,4 @@
 |74|v3.9.0|ChemRxiv|[chemrxiv.org](https://chemrxiv.org/)|
 |75||ScienceDaily|[www.sciencedaily.comy](https://www.sciencedaily.com)|
 |76|||[besjournals.onlinelibrary.wiley.com](https://besjournals.onlinelibrary.wiley.com)|
+|77||AnnualReviews|[www.annualreviews.org](https://www.annualreviews.org/)|
