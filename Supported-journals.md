@@ -12,14 +12,14 @@
 |9|v.1.4.0|UniOKLAHOMA|[www.ou.edu](https://www.ou.edu)|
 |10|v.1.4.0|LungCancer|[www.lungcancerjournal.info](https://www.lungcancerjournal.info)|
 |11|v.1.4.0|CellPress|[www.cell.com](https://www.cell.com)|
-|12|v.1.4.0|WileyOnlineLibrary|[febs.onlinelibrary.wiley.com](https://febs.onlinelibrary.wiley.com)<br>[onlinelibrary.wiley.com](https://onlinelibrary.wiley.com)<br>[besjournals.onlinelibrary.wiley.com](https://besjournals.onlinelibrary.wiley.com)<br>[stemcellsjournals.onlinelibrary.wiley.com](https://stemcellsjournals.onlinelibrary.wiley.com)<br>[anatomypubs.onlinelibrary.wiley.com](https://anatomypubs.onlinelibrary.wiley.com)<br>[agupubs.onlinelibrary.wiley.com](https://agupubs.onlinelibrary.wiley.com)|
+|12|v.1.4.0|WileyOnlineLibrary|[agupubs.onlinelibrary.wiley.com](https://agupubs.onlinelibrary.wiley.com)<br>[febs.onlinelibrary.wiley.com](https://febs.onlinelibrary.wiley.com)<br>[anatomypubs.onlinelibrary.wiley.com](https://anatomypubs.onlinelibrary.wiley.com)<br>[besjournals.onlinelibrary.wiley.com](https://besjournals.onlinelibrary.wiley.com)<br>[onlinelibrary.wiley.com](https://onlinelibrary.wiley.com)<br>[stemcellsjournals.onlinelibrary.wiley.com](https://stemcellsjournals.onlinelibrary.wiley.com)<br>|
 |13|v.1.4.0|JBC|[www.jbc.org](https://www.jbc.org)|
 |14|v.1.4.0|Biologists|[bio.biologists.org](https://bio.biologists.org)<br>[dev.biologists.org](https://dev.biologists.org)<br>[jcs.biologists.org](https://jcs.biologists.org)|
 |15|v.1.4.0|BioMedCentral|[biologydirect.biomedcentral.com](https://biologydirect.biomedcentral.com)<br>[bmcbioinformatics.biomedcentral.com](https://bmcbioinformatics.biomedcentral.com)<br>[bmcevolbiol.biomedcentral.com](https://bmcevolbiol.biomedcentral.com)<br>[bmcgenomics.biomedcentral.com](https://bmcgenomics.biomedcentral.com)<br>[bmcmedicine.biomedcentral.com](https://bmcmedicine.biomedcentral.com)<br>[genomebiology.biomedcentral.com](https://genomebiology.biomedcentral.com)<br>[retrovirology.biomedcentral.com](https://retrovirology.biomedcentral.com)|
 |16|v.1.4.0|IEEEXplore|[ieeexplore.ieee.org](https://ieeexplore.ieee.org)|
 |17|v.1.4.0|JSTAGE|[www.jstage.jst.go.jp](https://www.jstage.jst.go.jp)|
 |18|v.1.4.0|ACSPublications|[pubs.acs.org](https://pubs.acs.org/)|
-|19|v.1.4.0|StemCells|[stemcellsjournals.onlinelibrary.wiley.com](https://stemcellsjournals.onlinelibrary.wiley.com)|
+|~19~|~v.1.4.0~|~StemCells~|~[stemcellsjournals.onlinelibrary.wiley.com](https://stemcellsjournals.onlinelibrary.wiley.com)~|
 |20|v.1.4.0|UniKeio|[keio.pure.elsevier.com](https://keio.pure.elsevier.com)|
 |21|v.1.4.0|PLOSONE|[journals.plos.org](https://journals.plos.org)|
 |22|v.1.4.0|frontiers|[www.frontiersin.org](https://www.frontiersin.org)|
@@ -39,7 +39,7 @@
 |36|v.3.2.2|ACM|[dl.acm.org](https://dl.acm.org)|
 |37|v.3.4.0|APS|[journals.aps.org](https://journals.aps.org)|
 |38|v.3.4.0|ASIP|[ajp.amjpathol.org](https://ajp.amjpathol.org)|
-|39|v.3.4.0|AnatomyPubs|[anatomypubs.onlinelibrary.wiley.com](https://anatomypubs.onlinelibrary.wiley.com)|
+|~39~|~v.3.4.0~|~AnatomyPubs~|~[anatomypubs.onlinelibrary.wiley.com](https://anatomypubs.onlinelibrary.wiley.com)~|
 |40|v.3.4.0|RenalPhysiology|[journals.physiology.org](https://journals.physiology.org)|
 |41|v.3.4.0|Genetics|[www.genetics.org](https://www.genetics.org)|
 |42|v.3.4.0|GeneDev|[genesdev.cshlp.org](https://genesdev.cshlp.org)|
@@ -51,7 +51,7 @@
 |48|v.3.4.0|Bioscience|[www.bioscience.org](https://www.bioscience.org)|
 |49|v.3.4.0|RadioGraphics|[pubs.rsna.org](https://pubs.rsna.org)|
 |50|v.3.4.0|PediatricSurgery|[www.jpedsurg.org](https://www.jpedsurg.org)|
-|51|v.3.4.3|AGUPublications|[agupubs.onlinelibrary.wiley.com](https://agupubs.onlinelibrary.wiley.com)|
+|~51~|~v.3.4.3~|~AGUPublications~|~[agupubs.onlinelibrary.wiley.com](https://agupubs.onlinelibrary.wiley.com)~|
 |52|v3.4.4|NEJM|[www.nejm.org](https://www.nejm.org)|
 |53|v3.4.4|LWWJournals|[journals.lww.com](https://journals.lww.com)|
 |54|v3.5.0|ARVOJournals|[iovs.arvojournals.org](https://iovs.arvojournals.org/)<br>[jov.arvojournals.org](https://jov.arvojournals.org/)<br>[tvst.arvojournals.org](https://tvst.arvojournals.org/)|
