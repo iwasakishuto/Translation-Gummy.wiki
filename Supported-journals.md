@@ -31,7 +31,7 @@
 |28|v.3.2.0|bioRxiv|[www.biorxiv.org](https://www.biorxiv.org)|
 |29|v.3.2.0|RSCPublishing|[pubs.rsc.org](https://pubs.rsc.org)|
 |30|v.3.2.0|JSSE|[www.jsse.org](https://www.jsse.org)|
-|31|v.3.2.0|ScienceAdvances|[advances.sciencemag.org](https://advances.sciencemag.org)|
+|31|v.3.2.0|Science|[advances.sciencemag.org](https://advances.sciencemag.org)<br>[science.sciencemag.org](https://science.sciencemag.org/)<br>[www.science.org](https://www.science.org/)|
 |32|v.3.2.0|medRxiv|[www.medrxiv.org](https://www.medrxiv.org)|
 |33|v.3.2.0|ACLAnthology|[www.aclweb.org](https://www.aclweb.org)|
 |34|v.3.2.1|PNAS|[www.pnas.org](https://www.pnas.org)|
@@ -56,7 +56,7 @@
 |53|v3.4.4|LWWJournals|[journals.lww.com](https://journals.lww.com)|
 |54|v3.5.0|ARVOJournals|[iovs.arvojournals.org](https://iovs.arvojournals.org/)<br>[jov.arvojournals.org](https://jov.arvojournals.org/)<br>[tvst.arvojournals.org](https://tvst.arvojournals.org/)|
 |55|v3.5.0|LearningMemory|[learnmem.cshlp.org](https://learnmem.cshlp.org/)|
-|56|v3.5.0|ScienceMag|[science.sciencemag.org](https://science.sciencemag.org/)|
+|~56~|~v3.5.0~|~ScienceMag~|~[science.sciencemag.org](https://science.sciencemag.org/)~|
 |57|v3.5.0|PsyChiArtist|[www.psychiatrist.com](https://www.psychiatrist.com/)|
 |58|v3.5.0|Oncotarget|[www.oncotarget.com](https://www.oncotarget.com/)|
 |59|v3.5.0|ClinicalEndoscopy|[www.e-ce.org](https://www.e-ce.org/)|
@@ -75,6 +75,5 @@
 |72|v3.8.2|JNeurosci|[www.jneurosci.org](https://www.jneurosci.org/)|
 |73|v3.9.0|Hindawi|[www.hindawi.com](https://www.hindawi.com/)|
 |74|v3.9.0|ChemRxiv|[chemrxiv.org](https://chemrxiv.org/)|
-|75||ScienceDaily|[www.sciencedaily.comy](https://www.sciencedaily.com)|
-|76||AnnualReviews|[www.annualreviews.org](https://www.annualreviews.org/)|
-|77||Science|[www.science.org](https://www.science.org/)|
+|75|v4.0.0|ScienceDaily|[www.sciencedaily.comy](https://www.sciencedaily.com)|
+|76|v4.0.0|AnnualReviews|[www.annualreviews.org](https://www.annualreviews.org/)|
